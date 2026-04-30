@@ -1,0 +1,13 @@
+{% extends 'festival/layout.html' %}
+
+{% block content %}
+<h2>Tem a certeza que quer apagar?</h2>
+<p>{{ concerto }}</p>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Sim, apagar</button>
+</form>
+
+<a href="{% url 'dias' %}">Cancelar</a>
+{%endblock%}

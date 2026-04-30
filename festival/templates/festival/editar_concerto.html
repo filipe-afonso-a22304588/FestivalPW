@@ -10,5 +10,12 @@
         {{ form.as_p }}
         <button type="submit" class="btn">Guardar</button>
     </form>
+    <form method="post" action="{% url 'apagar_concerto' concerto.pk %}"
+        style="display: grid; gap: 12px; max-width: 520px;">
+        {% csrf_token %}
+        <button type="submit" class="btn">
+            Apagar concerto
+        </button>
+    </form>
 </article>
 {% endblock %}
